@@ -142,7 +142,7 @@ namespace prvi_domaci
                 case ".jpeg": return "image/jpeg";
                 case ".png": return "image/png";
                 case ".txt": return "text/plain";
-                case ".html": return "text/htm";
+                case ".html": return "text/html";
                 default: return "application/octet-stream";
             }
         }
